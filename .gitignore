@@ -8,11 +8,15 @@ EASY/*
 
 MEDIUM/*
 
+!MEDIUM/
+
 !MEDIUM/.CPP
 
 !MEDIUM/.cpp
 
 TOUGH/*
+
+!TOUGH/
 
 TOUGH/.CPP
 
