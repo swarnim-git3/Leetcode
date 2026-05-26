@@ -1,6 +1,12 @@
 .vscode/
 
-# Ignore files without extension only
-EASY/[^.]*
-MEDIUM/[^.]*
-TOUGH/[^.]*
+EASY/*
+!EASY/*.cpp
+!EASY/
+
+MEDIUM/*
+!MEDIUM/*.cpp
+
+
+TOUGH/*
+!TOUGH/*.cpp
